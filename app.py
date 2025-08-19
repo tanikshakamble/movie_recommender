@@ -3,7 +3,7 @@ import pandas as pd
 from apyori import apriori
 
 # Load dataset
-dataset = pd.read_csv('netflix_recommendations.csv', header=None)
+dataset = pd.read_csv('movie_recommendation_data.csv', header=None)
 
 # Preprocess transactions
 transactions = dataset.apply(lambda row: row.dropna().tolist(), axis=1).tolist()
