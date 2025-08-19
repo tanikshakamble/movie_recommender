@@ -16,8 +16,13 @@ It analyzes a dataset of Netflix viewing history to suggest related movies that 
 ---
 
 ## 📂 Project Structure
-├── app.py                       # Main Streamlit app (with dropdown + search option)
-├── streamlit_app.py             # Simpler Streamlit version (text input only)
-├── netflix_recommendations.csv  # Dataset of movie baskets (user watch history)
-├── netflixmovie_recommendation.ipynb  # Notebook for exploration & testing
+├── app.py # Main Streamlit app (with dropdown + search option)                                                                                                                                                      
+
+├── streamlit_app.py # Simpler Streamlit version (text input only)
+
+├── netflix_recommendations.csv # Dataset of movie baskets (user watch history)
+
+├── netflixmovie_recommendation.ipynb # Notebook for exploration & testing
+
+
 
